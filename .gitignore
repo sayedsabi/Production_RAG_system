@@ -25,3 +25,9 @@ evaluation/reports/
 # Keep directory placeholders if needed
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+data/chroma_db/

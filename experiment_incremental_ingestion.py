@@ -1,0 +1,3 @@
+from src.ingestion.incremental_ingestion import run_incremental_ingestion
+
+run_incremental_ingestion()

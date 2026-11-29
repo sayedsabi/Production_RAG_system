@@ -1,0 +1,36 @@
+
+[
+  {
+    "id": "rag_001",
+    "question": "How long do access tokens last, and how can new ones be obtained?",
+    "expected_answer": "Access tokens expire after 15 minutes. Refresh tokens can be used to obtain new access tokens.",
+    "expected_sources": [
+      "data/raw/api_security.md"
+    ],
+    "expected_facts": [
+      "Access tokens expire after 15 minutes",
+      "Refresh tokens can be used to obtain new access tokens"
+    ],
+    "answerability": "answerable"
+  },
+  {
+    "id": "rag_002",
+    "question": "What is the password reset SLA?",
+    "expected_answer": "The provided documents do not contain enough information to answer this question.",
+    "expected_sources": [],
+    "expected_facts": [],
+    "answerability": "unanswerable"
+  },
+  {
+    "id": "rag_003",
+    "question": "How long do access tokens last, and what happens when a refresh token expires?",
+    "expected_answer": "Access tokens expire after 15 minutes. The provided documents do not specify what happens when a refresh token expires.",
+    "expected_sources": [
+      "data/raw/api_security.md"
+    ],
+    "expected_facts": [
+      "Access tokens expire after 15 minutes"
+    ],
+    "answerability": "partially_answerable"
+  }
+]
